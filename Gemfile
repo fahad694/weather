@@ -37,7 +37,7 @@ gem "image_processing", "~> 1.2"
 # Admin panel for Rails applications [https://avo.app]
 gem "avo", "~> 3.3.0"
 
-gem "pagy", "~> 6.0.0"
+gem "pagy", "~> 9.4.0"
 
 
 group :development, :test do
