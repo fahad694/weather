@@ -1,0 +1,10 @@
+<h3>All Cities</h3>
+
+<%= form_with url: forecast_path, method: :get do |f| %>
+  <div>
+    <%= f.label :city_id, "Select City" %>
+    <%= f.select :city_id, options_from_collection_for_select(@cities, :id, :city) %>
+  </div>
+
+  <%= f.submit "Get Forecast" %>
+<% end %>

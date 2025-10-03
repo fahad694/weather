@@ -1,0 +1,20 @@
+<h2>7-Day Forecast for <%= @city.city %>, <%= @city.state %></h2>
+
+<table border="1">
+  <tr>
+    <th>Date</th>
+    <th>Min Temp (°C)</th>
+    <th>Max Temp (°C)</th>
+  </tr>
+  
+  <% @forecast[:dates].each_with_index do |date, i| %>
+    <tr>
+      <td><%= date %></td>
+      <td><%= @forecast[:min_temps][i] %></td>
+      <td><%= @forecast[:max_temps][i] %></td>
+    </tr>
+  <% end %>
+</table>
+
+<br>
+<%= link_to "Back", root_path %>
